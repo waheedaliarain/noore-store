@@ -115,7 +115,7 @@ items: bag.map(([k, n]) => ({ name: D[k].name, size: D[k].size, img: B(D[k].imgs
 countLabel: count + ' items', form: !st.placed, done: st.placed,
 placeLabel: (st.pay === 'cod' ? 'Place order · ' : 'Pay ') + total,
 payName: names[st.pay], shipName: st.ship === 'exp' ? 'Express delivery' : 'Standard delivery', eta: st.ship === 'exp' ? 'Next working day' : '2–4 working days',
-place: () => { if (!NooreValidate()) return; NooreCart.clear(); this.setState({ placed: true }); window.scrollTo(0, 0); }, back: () => this.setState({ placed: false }),
+place: () => { if (!NooreValidate()) return; try { const os = JSON.parse(localStorage.getItem('noore-orders') || '[]'); os.push({ no: v.orderNo, date: new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }), items: count, total: after + fee, pay: names[st.pay] }); localStorage.setItem('noore-orders', JSON.stringify(os)); } catch (e) {} NooreCart.clear(); this.setState({ placed: true }); window.scrollTo(0, 0); }, back: () => this.setState({ placed: false }),
 stdOn: st.ship === 'std', stdOff: st.ship !== 'std', expOn: st.ship === 'exp', expOff: st.ship !== 'exp',
 stdPick: () => this.setState({ ship: 'std' }), expPick: () => this.setState({ ship: 'exp' }) };
 for (const k of Object.keys(names)) { v[k + 'On'] = st.pay === k; v[k + 'Off'] = st.pay !== k; v[k + 'Pick'] = () => this.setState({ pay: k }); }

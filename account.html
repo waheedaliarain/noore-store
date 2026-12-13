@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your account | Nooré</title>
+<meta name="description" content="Sign in to see your Nooré orders and details.">
+<meta property="og:title" content="Your account | Nooré">
+<meta property="og:description" content="Sign in to see your Nooré orders and details.">
+<meta property="og:image" content="/p7-main.jpg">
+<meta name="theme-color" content="#0E3629">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/icon-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+<style>html{scroll-behavior:smooth}*:focus-visible{outline:2px solid #C8A96A;outline-offset:2px}img{max-width:100%}</style>
+</head>
+<body>
+<div id="app"></div>
+<template id="dc">
+<div style="font-family:Jost,sans-serif;color:#0E3629;background:#F6F1E8;min-width:320px;min-height:100vh;display:flex;flex-direction:column">
+<div style="background:#0E3629;color:#F6F1E8;text-align:center;font-size:14px;font-weight:500;padding:10px 16px">Launch offer: 15% off everything · Free delivery over PKR 2,500 · Cash on delivery</div>
+
+<header style="position:sticky;top:0;z-index:20;background:#F6F1E8;border-bottom:1px solid #E2D6C0">
+<div style="max-width:1280px;margin:0 auto;padding:12px 24px;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:16px">
+<a href="index.html" style="display:inline-flex;align-items:center;gap:8px;min-height:44px;color:#0E3629;text-decoration:none;font-size:15px;flex:1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>Back to shop</a>
+<a href="index.html" aria-label="Nooré home"><img src="logo.svg" alt="Nooré" style="height:44px;display:block"></a>
+<div style="flex:1;display:flex;justify-content:flex-end"><a href="cart.html" style="display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid #CFC4B0;border-radius:999px;color:#0E3629;text-decoration:none;font-size:14px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"></path><path d="M9 8a3 3 0 016 0"></path></svg>Bag</a></div>
+</div>
+</header>
+<main style="flex:1;width:100%;max-width:1280px;margin:0 auto;padding:40px 24px 80px;box-sizing:border-box"><h1 style="font-family:'EB Garamond',Georgia,serif;font-weight:500;font-size:clamp(40px,4.4vw,56px);line-height:1;margin:0 0 8px;text-align:{{ align }}">{{ title }}</h1><p style="margin:0 0 32px;font-size:17px;color:#5A6851;text-align:{{ align }}">{{ sub }}</p><sc-if value="{{ out }}" hint-placeholder-val="{{ true }}"><div style="max-width:480px;margin:0 auto;background:#FFFDF8;border:1px solid #E8DFCF;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:16px"><div style="display:flex;gap:6px;background:#EFE7DA;border-radius:999px;padding:5px"><sc-if value="{{ modeIn }}" hint-placeholder-val="{{ true }}"><button aria-pressed="true" onClick="{{ toIn }}" style="flex:1;min-height:48px;border:0;border-radius:999px;background:#0E3629;color:#F6F1E8;font-family:Jost,sans-serif;font-size:15px;font-weight:500;cursor:pointer">Sign in</button></sc-if><sc-if value="{{ modeInOff }}" hint-placeholder-val="{{ false }}"><button aria-pressed="false" onClick="{{ toIn }}" style="flex:1;min-height:48px;border:0;border-radius:999px;background:transparent;color:#0E3629;font-family:Jost,sans-serif;font-size:15px;cursor:pointer">Sign in</button></sc-if><sc-if value="{{ modeUp }}" hint-placeholder-val="{{ true }}"><button aria-pressed="true" onClick="{{ toUp }}" style="flex:1;min-height:48px;border:0;border-radius:999px;background:#0E3629;color:#F6F1E8;font-family:Jost,sans-serif;font-size:15px;font-weight:500;cursor:pointer">Create account</button></sc-if><sc-if value="{{ modeUpOff }}" hint-placeholder-val="{{ false }}"><button aria-pressed="false" onClick="{{ toUp }}" style="flex:1;min-height:48px;border:0;border-radius:999px;background:transparent;color:#0E3629;font-family:Jost,sans-serif;font-size:15px;cursor:pointer">Create account</button></sc-if></div><sc-if value="{{ modeUp }}" hint-placeholder-val="{{ false }}"><label style="display:flex;flex-direction:column;gap:6px;font-size:14px;color:#33402E">Full name<input name="name" type="text" autocomplete="name" placeholder="Ayesha Khan" style="width:100%;box-sizing:border-box;min-height:50px;padding:0 14px;border:1px solid #CFC4B0;border-radius:12px;background:#FFFFFF;font-family:Jost,sans-serif;font-size:16px;color:#0E3629"></label></sc-if><label style="display:flex;flex-direction:column;gap:6px;font-size:14px;color:#33402E">Email<input name="email" type="email" autocomplete="email" placeholder="you@example.com" style="width:100%;box-sizing:border-box;min-height:50px;padding:0 14px;border:1px solid #CFC4B0;border-radius:12px;background:#FFFFFF;font-family:Jost,sans-serif;font-size:16px;color:#0E3629"></label><sc-if value="{{ modeUp }}" hint-placeholder-val="{{ false }}"><label style="display:flex;flex-direction:column;gap:6px;font-size:14px;color:#33402E">Mobile number<input name="phone" type="tel" autocomplete="tel" placeholder="03XX XXXXXXX" style="width:100%;box-sizing:border-box;min-height:50px;padding:0 14px;border:1px solid #CFC4B0;border-radius:12px;background:#FFFFFF;font-family:Jost,sans-serif;font-size:16px;color:#0E3629"></label></sc-if><label style="display:flex;flex-direction:column;gap:6px;font-size:14px;color:#33402E">Password<input name="password" type="password" autocomplete="current-password" placeholder="" style="width:100%;box-sizing:border-box;min-height:50px;padding:0 14px;border:1px solid #CFC4B0;border-radius:12px;background:#FFFFFF;font-family:Jost,sans-serif;font-size:16px;color:#0E3629"></label><p id="acc-err" role="alert" style="margin:0;font-size:14px;color:#B0304F;min-height:0">{{ err }}</p><button onClick="{{ submit }}" style="min-height:54px;border:0;border-radius:999px;background:#0E3629;color:#F6F1E8;font-family:Jost,sans-serif;font-size:16px;font-weight:500;cursor:pointer">{{ submitLabel }}</button><p style="margin:0;font-size:14px;line-height:1.5;color:#5A6851;text-align:center">Demo account: your details are kept only in this browser. Your password is never saved.</p></div></sc-if><sc-if value="{{ signed }}" hint-placeholder-val="{{ false }}"><div style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start"><aside style="flex:0 1 280px;min-width:240px;background:#0E3629;color:#F6F1E8;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px"><span style="width:64px;height:64px;border-radius:50%;background:#C8A96A;color:#0E3629;display:flex;align-items:center;justify-content:center;font-family:'EB Garamond',Georgia,serif;font-weight:500;font-size:30px">{{ initial }}</span><p style="margin:0;font-family:'EB Garamond',Georgia,serif;font-weight:500;font-size:30px;line-height:1.05">{{ u.name }}</p><p style="margin:0;font-size:14px;color:#C8D2C2;word-break:break-all">{{ u.email }}</p><a href="index.html#shop" style="display:flex;align-items:center;justify-content:center;min-height:46px;margin-top:8px;border-radius:999px;background:#C8A96A;color:#0E3629;text-decoration:none;font-weight:500">Shop the range</a><button onClick="{{ signOut }}" style="min-height:46px;border-radius:999px;border:1px solid #3E6455;background:transparent;color:#F6F1E8;font-family:Jost,sans-serif;font-size:15px;cursor:pointer">Sign out</button></aside><div style="flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:28px"><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px"><div style="background:#FFFDF8;border:1px solid #E8DFCF;border-radius:20px;padding:20px"><p style="margin:0;font-family:'EB Garamond',Georgia,serif;font-weight:500;font-size:36px;line-height:1">{{ orderCount }}</p><p style="margin:6px 0 0;font-size:14px;color:#5A6851">Orders placed</p></div><div style="background:#FFFDF8;border:1px solid #E8DFCF;border-radius:20px;padding:20px"><p style="margin:0;font-family:'EB Garamond',Georgia,serif;font-weight:500;font-size:36px;line-height:1">{{ bagCount }}</p><p style="margin:6px 0 0;font-size:14px;color:#5A6851">Items in your bag</p></div><div style="background:#FFFDF8;border:1px solid #E8DFCF;border-radius:20px;padding:20px"><p style="margin:0;font-family:'EB Garamond',Georgia,serif;font-weight:500;font-size:36px;line-height:1">15%</p><p style="margin:6px 0 0;font-size:14px;color:#5A6851">Launch discount on everything</p></div></div><section><h2 style="font-family:'EB Garamond',Georgia,serif;font-weight:500;font-size:30px;line-height:1;margin:0 0 16px">Your orders</h2><sc-if value="{{ noOrders }}" hint-placeholder-val="{{ false }}"><div style="background:#FFFDF8;border:1px solid #E8DFCF;border-radius:20px;padding:32px;text-align:center"><p style="margin:0;font-family:'EB Garamond',Georgia,serif;font-weight:500;font-size:26px">No orders yet</p><p style="margin:8px 0 0;font-size:15px;color:#5A6851">Orders you place while signed in will show here.</p><a href="index.html#shop" style="display:inline-flex;align-items:center;min-height:48px;padding:0 24px;margin-top:16px;border-radius:999px;background:#0E3629;color:#F6F1E8;text-decoration:none;font-weight:500">Start shopping</a></div></sc-if><sc-for list="{{ orders }}" as="o" hint-placeholder-count="2"><div style="background:#FFFDF8;border:1px solid #E8DFCF;border-radius:20px;padding:20px 22px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-bottom:12px"><div style="flex:1 1 220px;min-width:0"><p style="margin:0;font-size:16px;font-weight:500">Order #{{ o.no }}</p><p style="margin:4px 0 0;font-size:14px;color:#5A6851">{{ o.date }} · {{ o.count }} · {{ o.pay }}</p></div><span style="display:inline-flex;align-items:center;min-height:30px;padding:0 12px;border-radius:999px;background:#E4EADF;font-size:13px;font-weight:500">Processing</span><strong style="font-size:17px;font-weight:600">{{ o.total }}</strong><a href="track.html" style="display:inline-flex;align-items:center;min-height:42px;padding:0 18px;border-radius:999px;border:1px solid #CFC4B0;color:#0E3629;text-decoration:none;font-size:14px">Track</a></div></sc-for></section><section><h2 style="font-family:'EB Garamond',Georgia,serif;font-weight:500;font-size:30px;line-height:1;margin:0 0 16px">Your details</h2><div style="background:#FFFDF8;border:1px solid #E8DFCF;border-radius:20px;padding:12px 24px"><p style="margin:0;padding:14px 0;border-bottom:1px solid #EDE5D6;display:flex;justify-content:space-between;gap:16px;font-size:15px"><span style="color:#5A6851">Name</span><span>{{ u.name }}</span></p><p style="margin:0;padding:14px 0;border-bottom:1px solid #EDE5D6;display:flex;justify-content:space-between;gap:16px;font-size:15px"><span style="color:#5A6851">Email</span><span>{{ u.email }}</span></p><p style="margin:0;padding:14px 0;border-bottom:1px solid #EDE5D6;display:flex;justify-content:space-between;gap:16px;font-size:15px"><span style="color:#5A6851">Mobile</span><span>{{ u.phone }}</span></p><p style="margin:0;padding:14px 0;display:flex;justify-content:space-between;gap:16px;font-size:15px"><span style="color:#5A6851">Member since</span><span>{{ u.since }}</span></p></div></section></div></div></sc-if></main>
+<div style="position:sticky;bottom:20px;z-index:25;display:flex;justify-content:flex-end;padding:0 24px;pointer-events:none;margin-top:24px">
+<a href="https://wa.me/923492907066" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp" style="pointer-events:auto;display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 20px 0 14px;border-radius:999px;background:#25D366;color:#073B1D;text-decoration:none;font-weight:500;font-size:15px"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path fill="#073B1D" d="M16 3a13 13 0 00-11.2 19.6L3 29l6.6-1.7A13 13 0 1016 3zm0 23.6a10.6 10.6 0 01-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1116 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 01-4.3-3.8c-.3-.6.3-.5.9-1.7a.6.6 0 000-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 00-.9.4 3.6 3.6 0 00-1.1 2.7 6.3 6.3 0 001.3 3.3 14.3 14.3 0 005.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 002.2-1.5 2.7 2.7 0 00.2-1.5c-.1-.2-.3-.3-.6-.4z"></path></svg>Chat on WhatsApp</a>
+</div>
+<footer style="background:#0E3629;color:#B9C6B2;font-size:14px">
+<div style="max-width:1280px;margin:0 auto;padding:24px;box-sizing:border-box;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px"><span>© 2026 Nooré. Made in Pakistan.</span><span style="display:flex;flex-wrap:wrap;gap:6px 20px"><a href="mailto:support@noore.com" style="color:inherit">support@noore.com</a><a href="https://wa.me/923492907066" target="_blank" rel="noopener" style="color:inherit">WhatsApp: +92 349 2907066</a></span></div>
+</footer>
+</div>
+</template>
+<script src="dc.js"></script>
+<script src="cart.js"></script>
+<script>
+const NOORE_IMG = {"b2f47b08f99ad06c11b2bcc229825146": "logo.svg", "3d5480865d28e3ae26f486d339a0c1bf": "logo-white.svg", "62fedbdb252834a2aca78267590af7e6": "p1-main.jpg", "553ac4fb8417a8169b3652c40e6352c1": "p2-main.jpg", "7698566e6a1d6a4a05cfb159426cce90": "p3-main.jpg", "3fe10549f3787cb5fa1f22e1f65f998a": "p4-main.jpg", "4fad189e64e291e044e6e96d315df7ea": "p5-main.jpg", "15d72aed3727421bb539f70a19612a5e": "p6-main.jpg", "10590b59d2b19eb41254ba57422a5928": "p7-main.jpg", "ed0628fda010d695e3332551c338eab9": "p8-main.jpg", "c4bb53f8c86339a362c1222d3711c902": "p9-main.jpg", "03529f386345e56a34e3b3c10304185c": "p10-main.jpg", "f4ae1340744e22575295eec9afe149ab": "p1-f.jpg", "adcbe0b6f7e9d9daa4417b0b5e8df979": "p1-m.jpg", "587367b0f7d1ab86182a2beb4ae1e9d9": "p2-f.jpg", "c69b7dcd7db2f52c60a71a564e47b83a": "p2-m.jpg", "448b8003be3cb258fd12def00098b20c": "p3-m.jpg", "479ed3a28bad64f313feb61122db8e4e": "p3-main2.jpg", "02e137861e5ca233b9e376ac803ccc42": "p4-f.jpg", "9d1f57dda063224dcffe03bc6a884d1e": "p4-m.jpg", "5d514383d486b32655a207812fb5e6f4": "p5-f.jpg", "4ca0812e01b854ff8d914c92c231c48a": "p5-m.jpg", "4d2455fafe0ec798dbc71c403370d129": "p6-f.jpg", "f3b658f302511de56c09fec6f22ab4c4": "p7-f.jpg", "032b110352a19839cb2d450aa8e037eb": "p8-f.jpg", "d7a460fe4047ec81708e968bea393053": "p9-f.jpg", "6bb13c0252e2a0eab7e73c21291e6a3c": "p9-m.jpg", "80d44f9740641000be396526f644c051": "p10-f.jpg", "1dbe339cafa90460ae5b6cc6dac76dee": "p1-h.jpg", "198bf32ebd9c7bed782497e0e05e9c27": "p2-h.jpg", "0fdb955588bf79302101d0d59b1ac36d": "p3-h.jpg", "cdee9ce98a754b4a4e3d8adc8d6c037b": "p4-h.jpg", "01f602ebc19ed43859df5d51c85983d0": "p5-h.jpg", "8b0623cf0d665ec02770825499f25f54": "p6-h.jpg", "3cbafe9f479e211fe1c1fd680e9861a0": "p7-h.jpg", "472103de0b2e60b1cd7a405f4f8adca3": "p8-h.jpg", "396ac3e3790623337586a2372b8ec000": "p9-h.jpg", "2b1064e4c5bb3ed88bcb8474623badd2": "p10-h.jpg"};
+class Component extends DCLogic {
+constructor(props) {
+super(props);
+let u = null;
+try { u = JSON.parse(localStorage.getItem('noore-user') || 'null'); } catch (e) { u = null; }
+if (!u && props.preview === 'signed-in') u = { name: 'Ayesha Khan', email: 'ayesha@example.com', phone: '0300 1234567', since: 'December 2026' };
+this.state = { u, mode: 'in', err: '' };
+}
+renderVals() {
+const st = this.state;
+const pkr = (n) => 'PKR ' + n.toLocaleString('en-US');
+let orders = [];
+try { orders = JSON.parse(localStorage.getItem('noore-orders') || '[]'); } catch (e) { orders = []; }
+if (!orders.length && this.props.preview === 'signed-in') orders = [{ no: 'NR-261213-0482', date: '13 Dec 2026', items: 3, total: 3950, pay: 'Debit or credit card' }];
+let bagCount = 0;
+try { bagCount = (typeof NooreCart !== 'undefined') ? NooreCart.count() : 0; } catch (e) { bagCount = 0; }
+const get = (n) => { const el = document.querySelector('main input[name="' + n + '"]'); return el ? el.value.trim() : ''; };
+const submit = () => {
+const email = get('email'), pw = get('password'), name = get('name'), phone = get('phone');
+if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return this.setState({ err: 'Please enter a valid email address.' });
+if (pw.length < 6) return this.setState({ err: 'Your password needs at least 6 characters.' });
+let saved = null;
+try { saved = JSON.parse(localStorage.getItem('noore-user') || 'null'); } catch (e) { saved = null; }
+let u;
+if (st.mode === 'up') {
+if (!name) return this.setState({ err: 'Please enter your name.' });
+u = { name, email, phone: phone || 'Not added', since: new Date().toLocaleDateString('en-GB', { month: 'long', year: 'numeric' }) };
+} else {
+u = saved && saved.email === email ? saved : { name: email.split('@')[0].replace(/[._-]+/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()), email, phone: 'Not added', since: new Date().toLocaleDateString('en-GB', { month: 'long', year: 'numeric' }) };
+}
+try { localStorage.setItem('noore-user', JSON.stringify(u)); } catch (e) {}
+this.setState({ u, err: '' });
+window.scrollTo(0, 0);
+};
+const u = st.u;
+return {
+out: !u, signed: !!u,
+modeIn: st.mode === 'in', modeUp: st.mode === 'up', modeInOff: st.mode !== 'in', modeUpOff: st.mode !== 'up',
+toIn: () => this.setState({ mode: 'in', err: '' }), toUp: () => this.setState({ mode: 'up', err: '' }),
+submit, err: st.err, submitLabel: st.mode === 'up' ? 'Create account' : 'Sign in',
+title: u ? 'Hi, ' + u.name.split(' ')[0] : 'Your account',
+sub: u ? 'Your orders and details in one place.' : 'Sign in to see your orders, or create an account in a few seconds.',
+align: u ? 'left' : 'center',
+u: u || {}, initial: u ? u.name.charAt(0).toUpperCase() : '',
+orderCount: orders.length, bagCount, noOrders: orders.length === 0,
+orders: orders.slice().reverse().map((o) => ({ no: o.no, date: o.date, count: o.items + (o.items === 1 ? ' item' : ' items'), pay: o.pay, total: pkr(o.total) })),
+signOut: () => { try { localStorage.removeItem('noore-user'); } catch (e) {} this.setState({ u: null, mode: 'in' }); }
+};
+}
+}
+NooreMount(Component, {});
+</script>
+</body>
+</html>
