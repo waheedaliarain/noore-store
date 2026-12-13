@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Track your order | Nooré</title>
+<meta name="description" content="Enter your order number to see where your Nooré order is.">
+<meta property="og:title" content="Track your order | Nooré">
+<meta property="og:description" content="Enter your order number to see where your Nooré order is.">
+<meta property="og:image" content="/img/products/p7-main.jpg">
+<meta name="theme-color" content="#0E3629">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/img/icon-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+<style>html{scroll-behavior:smooth}*:focus-visible{outline:2px solid #C8A96A;outline-offset:2px}img{max-width:100%}</style>
+</head>
+<body>
+<div id="app"></div>
+<template id="dc">
+<div style="font-family:Jost,sans-serif;color:#0E3629;background:#F6F1E8;min-width:320px;min-height:100vh;display:flex;flex-direction:column">
+<div style="background:#0E3629;color:#F6F1E8;text-align:center;font-size:14px;font-weight:500;padding:10px 16px">Launch offer: 15% off everything · Free delivery over PKR 2,500 · Cash on delivery</div>
+
+<header style="position:sticky;top:0;z-index:20;background:#F6F1E8;border-bottom:1px solid #E2D6C0">
+<div style="max-width:1280px;margin:0 auto;padding:12px 24px;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:16px">
+<a href="index.html" style="display:inline-flex;align-items:center;gap:8px;min-height:44px;color:#0E3629;text-decoration:none;font-size:15px;flex:1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>Back to shop</a>
+<a href="index.html" aria-label="Nooré home"><img src="img/logo.svg" alt="Nooré" style="height:44px;display:block"></a>
+<div style="flex:1;display:flex;justify-content:flex-end"><a href="cart.html" style="display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid #CFC4B0;border-radius:999px;color:#0E3629;text-decoration:none;font-size:14px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"></path><path d="M9 8a3 3 0 016 0"></path></svg>Bag</a></div>
+</div>
+</header>
+<main style="flex:1;width:100%;max-width:1280px;margin:0 auto;padding:40px 24px 72px;box-sizing:border-box"><div style="text-align:center;margin-bottom:32px"><h1 style="font-family:'EB Garamond',Georgia,serif;font-weight:500;font-size:clamp(40px,4.4vw,56px);line-height:1;margin:0">Track your order</h1><p style="margin:12px 0 0;font-size:17px;color:#5A6851">Enter your order number to see where it is.</p></div><sc-if value="{{ ask }}" hint-placeholder-val="{{ false }}"><div style="max-width:560px;margin:0 auto;background:#FFFDF8;border:1px solid #E8DFCF;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:16px"><label style="display:flex;flex-direction:column;gap:6px;font-size:14px;color:#33402E">Order number<input type="text" value="NR-261213-0482" style="width:100%;box-sizing:border-box;min-height:52px;padding:0 14px;border:1px solid #CFC4B0;border-radius:12px;background:#FFFFFF;font-family:Jost,sans-serif;font-size:16px;color:#0E3629"></label><label style="display:flex;flex-direction:column;gap:6px;font-size:14px;color:#33402E">Mobile number or email used at checkout<input type="text" placeholder="03XX XXXXXXX" style="width:100%;box-sizing:border-box;min-height:52px;padding:0 14px;border:1px solid #CFC4B0;border-radius:12px;background:#FFFFFF;font-family:Jost,sans-serif;font-size:16px;color:#0E3629"></label><button onClick="{{ find }}" style="min-height:56px;border:0;border-radius:999px;background:#0E3629;color:#F6F1E8;font-family:Jost,sans-serif;font-size:17px;font-weight:500;cursor:pointer">Track order</button><p style="margin:0;font-size:14px;line-height:1.5;color:#5A6851">Your order number is in the confirmation SMS and email, and starts with NR.</p></div></sc-if><sc-if value="{{ show }}" hint-placeholder-val="{{ true }}"><div style="display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start"><div style="flex:1.4 1 520px;min-width:0;background:#FFFDF8;border:1px solid #E8DFCF;border-radius:24px;padding:32px"><div style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap"><div><p style="margin:0;font-size:14px;color:#5A6851">Order #NR-261213-0482</p><p style="margin:6px 0 0;font-family:'EB Garamond',Georgia,serif;font-weight:500;font-size:36px;line-height:1">{{ headline }}</p><p style="margin:8px 0 0;font-size:16px;color:#33402E">{{ eta }}</p></div><span style="display:inline-flex;align-items:center;min-height:34px;padding:0 14px;border-radius:999px;background:#E4EADF;font-size:14px;font-weight:500">{{ badge }}</span></div><div style="height:8px;border-radius:999px;background:#E4EADF;margin:24px 0 28px;overflow:hidden"><div style="height:100%;width:{{ pct }};background:#63745A;border-radius:999px"></div></div><ol style="list-style:none;padding:0;margin:0"><sc-for list="{{ steps }}" as="s" hint-placeholder-count="6"><li style="display:flex;gap:16px;position:relative;padding-bottom:26px"><span style="position:absolute;left:15px;top:32px;bottom:0;width:2px;background:{{ s.line }}"></span><sc-if value="{{ s.done }}" hint-placeholder-val="{{ true }}"><span style="width:32px;height:32px;border-radius:50%;background:#0E3629;display:flex;align-items:center;justify-content:center;flex:none;position:relative"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C8A96A" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span></sc-if><sc-if value="{{ s.now }}" hint-placeholder-val="{{ false }}"><span style="width:32px;height:32px;border-radius:50%;background:#C8A96A;box-shadow:0 0 0 6px #EFE2C4;display:flex;align-items:center;justify-content:center;flex:none;position:relative"><span style="width:10px;height:10px;border-radius:50%;background:#0E3629"></span></span></sc-if><sc-if value="{{ s.todo }}" hint-placeholder-val="{{ false }}"><span style="width:32px;height:32px;border-radius:50%;border:2px solid #CFC4B0;background:#F6F1E8;box-sizing:border-box;flex:none;position:relative"></span></sc-if><div style="padding-top:4px"><p style="margin:0;font-size:17px;font-weight:{{ s.weight }};color:{{ s.color }}">{{ s.title }}</p><p style="margin:4px 0 0;font-size:14px;line-height:1.5;color:#5A6851">{{ s.note }}</p></div></li></sc-for></ol><button onClick="{{ reset }}" style="margin-top:4px;border:0;background:transparent;padding:10px 0;font-family:Jost,sans-serif;font-size:15px;color:#0E3629;text-decoration:underline;cursor:pointer">Track a different order</button></div><aside style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:20px"><div style="background:#FFFDF8;border:1px solid #E8DFCF;border-radius:24px;padding:12px 26px 22px"><p style="margin:0;padding:12px 0;border-bottom:1px solid #EDE5D6;display:flex;justify-content:space-between;gap:16px;font-size:15px"><span style="color:#5A6851">Delivering to</span><span style="text-align:right">Ayesha Khan, Karachi</span></p><p style="margin:0;padding:12px 0;border-bottom:1px solid #EDE5D6;display:flex;justify-content:space-between;gap:16px;font-size:15px"><span style="color:#5A6851">Delivery</span><span style="text-align:right">Standard, 2–4 working days</span></p><p style="margin:0;padding:12px 0;border-bottom:1px solid #EDE5D6;display:flex;justify-content:space-between;gap:16px;font-size:15px"><span style="color:#5A6851">Payment</span><span style="text-align:right">Debit or credit card</span></p><p style="margin:0;padding:12px 0;border-bottom:1px solid #EDE5D6;display:flex;justify-content:space-between;gap:16px;font-size:15px"><span style="color:#5A6851">Total</span><span style="text-align:right"><strong style="font-weight:600">PKR 3,950</strong></span></p><div style="display:flex;flex-direction:column;gap:12px;margin-top:16px"><sc-for list="{{ items }}" as="it" hint-placeholder-count="3"><div style="display:flex;gap:12px;align-items:center"><img src="{{ it.img }}" alt="" style="width:52px;height:52px;border-radius:10px;object-fit:cover"><span style="flex:1;font-size:14px;font-weight:500;line-height:1.3">{{ it.name }}</span><span style="font-size:14px;color:#5A6851">× 1</span></div></sc-for></div></div><div style="background:#0E3629;color:#F6F1E8;border-radius:24px;padding:26px"><p style="margin:0;font-family:'EB Garamond',Georgia,serif;font-weight:500;font-size:26px;line-height:1.1">Need help with this order?</p><p style="margin:10px 0 0;font-size:15px;line-height:1.55;color:#C8D2C2">Message us with your order number and we will reply within working hours.</p><a href="https://wa.me/923492907066" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;min-height:50px;margin-top:16px;border-radius:999px;background:#25D366;color:#073B1D;text-decoration:none;font-weight:500">Chat on WhatsApp</a><a href="mailto:support@noore.com" style="display:block;text-align:center;margin-top:12px;color:#F6F1E8;font-size:15px">support@noore.com</a></div></aside></div><p style="margin:24px 0 0;font-size:14px;color:#5A6851">This is a demo order. The status shown is an example, not a real shipment.</p></sc-if></main>
+<div style="position:sticky;bottom:20px;z-index:25;display:flex;justify-content:flex-end;padding:0 24px;pointer-events:none;margin-top:24px">
+<a href="https://wa.me/923492907066" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp" style="pointer-events:auto;display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 20px 0 14px;border-radius:999px;background:#25D366;color:#073B1D;text-decoration:none;font-weight:500;font-size:15px"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path fill="#073B1D" d="M16 3a13 13 0 00-11.2 19.6L3 29l6.6-1.7A13 13 0 1016 3zm0 23.6a10.6 10.6 0 01-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1116 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 01-4.3-3.8c-.3-.6.3-.5.9-1.7a.6.6 0 000-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 00-.9.4 3.6 3.6 0 00-1.1 2.7 6.3 6.3 0 001.3 3.3 14.3 14.3 0 005.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 002.2-1.5 2.7 2.7 0 00.2-1.5c-.1-.2-.3-.3-.6-.4z"></path></svg>Chat on WhatsApp</a>
+</div>
+<footer style="background:#0E3629;color:#B9C6B2;font-size:14px">
+<div style="max-width:1280px;margin:0 auto;padding:24px;box-sizing:border-box;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px"><span>© 2026 Nooré. Made in Pakistan.</span><span style="display:flex;flex-wrap:wrap;gap:6px 20px"><a href="mailto:support@noore.com" style="color:inherit">support@noore.com</a><a href="https://wa.me/923492907066" target="_blank" rel="noopener" style="color:inherit">WhatsApp: +92 349 2907066</a></span></div>
+</footer>
+</div>
+</template>
+<script src="js/dc.js"></script>
+<script src="js/cart.js"></script>
+<script>
+const NOORE_IMG = {"b2f47b08f99ad06c11b2bcc229825146": "img/logo.svg", "3d5480865d28e3ae26f486d339a0c1bf": "img/logo-white.svg", "62fedbdb252834a2aca78267590af7e6": "img/products/p1-main.jpg", "553ac4fb8417a8169b3652c40e6352c1": "img/products/p2-main.jpg", "7698566e6a1d6a4a05cfb159426cce90": "img/products/p3-main.jpg", "3fe10549f3787cb5fa1f22e1f65f998a": "img/products/p4-main.jpg", "4fad189e64e291e044e6e96d315df7ea": "img/products/p5-main.jpg", "15d72aed3727421bb539f70a19612a5e": "img/products/p6-main.jpg", "10590b59d2b19eb41254ba57422a5928": "img/products/p7-main.jpg", "ed0628fda010d695e3332551c338eab9": "img/products/p8-main.jpg", "c4bb53f8c86339a362c1222d3711c902": "img/products/p9-main.jpg", "03529f386345e56a34e3b3c10304185c": "img/products/p10-main.jpg", "f4ae1340744e22575295eec9afe149ab": "img/products/p1-f.jpg", "adcbe0b6f7e9d9daa4417b0b5e8df979": "img/products/p1-m.jpg", "587367b0f7d1ab86182a2beb4ae1e9d9": "img/products/p2-f.jpg", "c69b7dcd7db2f52c60a71a564e47b83a": "img/products/p2-m.jpg", "448b8003be3cb258fd12def00098b20c": "img/products/p3-m.jpg", "479ed3a28bad64f313feb61122db8e4e": "img/products/p3-main2.jpg", "02e137861e5ca233b9e376ac803ccc42": "img/products/p4-f.jpg", "9d1f57dda063224dcffe03bc6a884d1e": "img/products/p4-m.jpg", "5d514383d486b32655a207812fb5e6f4": "img/products/p5-f.jpg", "4ca0812e01b854ff8d914c92c231c48a": "img/products/p5-m.jpg", "4d2455fafe0ec798dbc71c403370d129": "img/products/p6-f.jpg", "f3b658f302511de56c09fec6f22ab4c4": "img/products/p7-f.jpg", "032b110352a19839cb2d450aa8e037eb": "img/products/p8-f.jpg", "d7a460fe4047ec81708e968bea393053": "img/products/p9-f.jpg", "6bb13c0252e2a0eab7e73c21291e6a3c": "img/products/p9-m.jpg", "80d44f9740641000be396526f644c051": "img/products/p10-f.jpg", "1dbe339cafa90460ae5b6cc6dac76dee": "img/products/p1-h.jpg", "198bf32ebd9c7bed782497e0e05e9c27": "img/products/p2-h.jpg", "0fdb955588bf79302101d0d59b1ac36d": "img/products/p3-h.jpg", "cdee9ce98a754b4a4e3d8adc8d6c037b": "img/products/p4-h.jpg", "01f602ebc19ed43859df5d51c85983d0": "img/products/p5-h.jpg", "8b0623cf0d665ec02770825499f25f54": "img/products/p6-h.jpg", "3cbafe9f479e211fe1c1fd680e9861a0": "img/products/p7-h.jpg", "472103de0b2e60b1cd7a405f4f8adca3": "img/products/p8-h.jpg", "396ac3e3790623337586a2372b8ec000": "img/products/p9-h.jpg", "2b1064e4c5bb3ed88bcb8474623badd2": "img/products/p10-h.jpg"};
+class Component extends DCLogic {
+constructor(props) { super(props); this.state = { show: props.stage !== 'ask' }; }
+renderVals() {
+const B = (id) => NOORE_IMG[id] || id;
+const D = {
+P1: { name: 'Rose & Aloe Gentle Face Wash', cat: 'Face wash', tag: 'Bestseller pick', skin: 'For dry and sensitive skin', size: '100 ml', price: 1250, imgs: ['62fedbdb252834a2aca78267590af7e6', 'f4ae1340744e22575295eec9afe149ab', 'adcbe0b6f7e9d9daa4417b0b5e8df979', '1dbe339cafa90460ae5b6cc6dac76dee'],
+ desc: 'A creamy, gentle cleanser that lifts away dirt and makeup without leaving skin tight. Rose water calms redness while pure aloe vera puts back the moisture a long day takes out.',
+ benefits: ['Cleans without stripping', 'Calms redness and irritation', 'Leaves skin soft and hydrated'],
+ how: 'Massage a coin-sized amount onto damp skin for 30 seconds, then rinse with lukewarm water. Use morning and night.',
+ ing: 'Aqua, Rosa Damascena (Rose) Flower Water, Aloe Barbadensis (Aloe Vera) Leaf Juice, Glycerin, Decyl Glucoside, Coco-Glucoside, Chamomilla Recutita (Chamomile) Flower Extract, Xanthan Gum, Citric Acid, Leuconostoc/Radish Root Ferment Filtrate.',
+ caution: 'For external use only. Avoid contact with eyes; if contact occurs, rinse well with water. Discontinue use if irritation occurs. Keep out of reach of children.' },
+P2: { name: 'Tea Tree & Neem Clarifying Face Wash', cat: 'Face wash', tag: 'Bestseller pick', skin: 'For oily and acne-prone skin', size: '100 ml', price: 1250, imgs: ['553ac4fb8417a8169b3652c40e6352c1', '587367b0f7d1ab86182a2beb4ae1e9d9', 'c69b7dcd7db2f52c60a71a564e47b83a', '198bf32ebd9c7bed782497e0e05e9c27'],
+ desc: 'A fresh gel cleanser for skin that gets shiny by noon. Tea tree oil and neem help keep pores clear, while willow bark gently loosens oil and dead skin. Skin feels clean and matte, never dry.',
+ benefits: ['Controls excess oil and shine', 'Helps prevent breakouts', 'Unclogs and refines pores'],
+ how: 'Lather a small amount on damp skin, focusing on the T-zone, then rinse with lukewarm water. Use morning and night.',
+ ing: 'Aqua, Aloe Barbadensis (Aloe Vera) Leaf Juice, Decyl Glucoside, Coco-Glucoside, Glycerin, Azadirachta Indica (Neem) Leaf Extract, Salix Alba (Willow) Bark Extract, Melaleuca Alternifolia (Tea Tree) Leaf Oil, Camellia Sinensis (Green Tea) Leaf Extract, Xanthan Gum, Citric Acid, Leuconostoc/Radish Root Ferment Filtrate.',
+ caution: 'For external use only. Avoid contact with eyes. Do not use on broken skin. Discontinue use if irritation occurs. Keep out of reach of children.' },
+P3: { name: "Charcoal & Mint Men's Face Wash", cat: 'Face wash', tag: 'For him', skin: 'For oily skin, daily use', size: '100 ml', price: 1350, imgs: ['7698566e6a1d6a4a05cfb159426cce90', '448b8003be3cb258fd12def00098b20c', '479ed3a28bad64f313feb61122db8e4e', '0fdb955588bf79302101d0d59b1ac36d'],
+ desc: 'Built for city heat, dust and long days. Activated charcoal draws out grime and oil from deep in the pores, and peppermint leaves a cool, wide-awake feeling that lasts.',
+ benefits: ['Deep cleans dust, sweat and pollution', 'Reduces oil and shine', 'Cools and refreshes skin'],
+ how: 'Work into a lather on a wet face and beard area for 30 to 60 seconds, then rinse well. Use daily, morning and night.',
+ ing: 'Aqua, Aloe Barbadensis (Aloe Vera) Leaf Juice, Decyl Glucoside, Coco-Glucoside, Glycerin, Charcoal Powder (Activated Bamboo Charcoal), Mentha Piperita (Peppermint) Oil, Citrus Limon (Lemon) Peel Extract, Xanthan Gum, Citric Acid, Leuconostoc/Radish Root Ferment Filtrate.',
+ caution: 'For external use only. Avoid contact with eyes. Discontinue use if irritation occurs. Keep out of reach of children.' },
+P4: { name: 'Goat Milk & Honey Handmade Soap', cat: 'Soaps', tag: 'Handmade', skin: 'For all skin types, face and body', size: '100 g', price: 650, imgs: ['3fe10549f3787cb5fa1f22e1f65f998a', '02e137861e5ca233b9e376ac803ccc42', '9d1f57dda063224dcffe03bc6a884d1e', 'cdee9ce98a754b4a4e3d8adc8d6c037b'],
+ desc: 'A small-batch, cold-processed bar that feels more like a treat than a soap. Goat milk nourishes dry skin, raw honey holds in moisture, and fine oats soothe itchiness.',
+ benefits: ['Cleans gently without drying', 'Nourishes and softens dry skin', 'Soothes itchiness and roughness'],
+ how: 'Lather between wet hands or on a loofah, massage onto face or body, then rinse. Keep on a draining soap dish so the bar stays firm.',
+ ing: 'Sodium Olivate, Sodium Cocoate, Goat Milk, Mel (Raw Honey), Avena Sativa (Oat) Kernel Flour, Butyrospermum Parkii (Shea) Butter, Glycerin, Tocopherol (Vitamin E).',
+ caution: 'For external use only. Avoid contact with eyes. Discontinue use if irritation occurs. Keep dry and out of reach of children.' },
+P5: { name: 'Sandalwood & Turmeric Glow Soap', cat: 'Soaps', tag: 'Handmade', skin: 'For dull and uneven skin, face and body', size: '100 g', price: 690, imgs: ['4fad189e64e291e044e6e96d315df7ea', '5d514383d486b32655a207812fb5e6f4', '4ca0812e01b854ff8d914c92c231c48a', '01f602ebc19ed43859df5d51c85983d0'],
+ desc: 'Inspired by the ubtan rituals of a South Asian bride. Sandalwood and turmeric have been used for glowing skin for centuries, and a touch of saffron adds a warm, radiant finish.',
+ benefits: ['Brightens dull skin', 'Helps even out skin tone over time', 'Leaves a soft, natural sandalwood scent'],
+ how: 'Lather on wet skin and massage gently for a minute, then rinse. Use daily on face and body.',
+ ing: 'Sodium Olivate, Sodium Cocoate, Aqua, Prunus Amygdalus Dulcis (Sweet Almond) Oil, Santalum Album (Sandalwood) Powder, Curcuma Longa (Turmeric) Root Powder, Crocus Sativus (Saffron) Flower Extract, Glycerin, Tocopherol (Vitamin E).',
+ caution: 'For external use only. Avoid contact with eyes. Turmeric may leave a light yellow tint on towels. Contains almond oil, so avoid if you have a nut allergy. Keep dry.' },
+P6: { name: 'Pure Rose Water Toner Mist', cat: 'Toner', tag: 'New', skin: 'For all skin types', size: '120 ml', price: 950, imgs: ['15d72aed3727421bb539f70a19612a5e', '4d2455fafe0ec798dbc71c403370d129', '8b0623cf0d665ec02770825499f25f54'],
+ desc: 'One spritz and skin feels awake again. Steam-distilled from fresh rose petals and blended with cooling cucumber, this alcohol-free mist balances skin after cleansing and helps serums absorb better.',
+ benefits: ['Balances skin after cleansing', 'Hydrates and refreshes instantly', 'Helps serums absorb better'],
+ how: 'Hold 20 cm from your face, close your eyes and mist 2 to 3 times after cleansing. Pat in gently. Use any time of day.',
+ ing: 'Rosa Damascena (Rose) Flower Water, Cucumis Sativus (Cucumber) Fruit Extract, Aloe Barbadensis (Aloe Vera) Leaf Juice, Glycerin, Leuconostoc/Radish Root Ferment Filtrate.',
+ caution: 'For external use only. Do not spray directly into eyes. Keep out of reach of children.' },
+P7: { name: 'Moonlight Vitamin C Glow Serum', cat: 'Serum', tag: 'Hero product', skin: 'For dull skin and dark spots', size: '30 ml', price: 2450, imgs: ['10590b59d2b19eb41254ba57422a5928', 'f3b658f302511de56c09fec6f22ab4c4', '3cbafe9f479e211fe1c1fd680e9861a0'],
+ desc: 'Our signature serum, and the reason for our tagline. Stable vitamin C and niacinamide work on dullness and dark spots, while licorice root helps even out tone. Three drops a day.',
+ benefits: ['Brightens dull skin', 'Fades the look of dark spots and acne marks', 'Hydrates without feeling greasy'],
+ how: 'After cleansing and toning, press 3 to 4 drops into face and neck. Follow with moisturiser, and sunscreen in the morning.',
+ ing: 'Aqua (Rosa Damascena Flower Water), Sodium Ascorbyl Phosphate (Vitamin C), Niacinamide, Glycerin, Glycyrrhiza Glabra (Licorice) Root Extract, Sodium Hyaluronate, Aloe Barbadensis Leaf Juice, Xanthan Gum, Leuconostoc/Radish Root Ferment Filtrate.',
+ caution: 'For external use only. Patch test before first use. Avoid eyes. Store away from direct sunlight and use sunscreen during the day.' },
+P8: { name: 'Moon Night Repair Cream', cat: 'Night cream', tag: 'New', skin: 'For normal to dry skin', size: '50 g', price: 2850, imgs: ['ed0628fda010d695e3332551c338eab9', '032b110352a19839cb2d450aa8e037eb', '472103de0b2e60b1cd7a405f4f8adca3'],
+ desc: 'A rich but breathable night cream that works while you sleep. Bakuchiol, a plant-based alternative to retinol, helps smooth the look of fine lines, while shea butter and squalane restore moisture overnight.',
+ benefits: ['Smooths the look of fine lines', 'Deeply moisturises overnight', 'Gentle enough for sensitive skin'],
+ how: 'After toner and serum, warm a pea-sized amount between your fingertips and press into face and neck. Use every night.',
+ ing: 'Aqua, Butyrospermum Parkii (Shea) Butter, Squalane, Bakuchiol, Glycerin, Prunus Amygdalus Dulcis (Sweet Almond) Oil, Cetearyl Olivate, Sorbitan Olivate, Tocopherol (Vitamin E), Leuconostoc/Radish Root Ferment Filtrate.',
+ caution: 'For external use only. Patch test before first use. Contains almond oil, so avoid if you have a nut allergy. Avoid eyes.' },
+P9: { name: 'Mineral Sunscreen SPF 50', cat: 'Sunscreen', tag: 'New', skin: 'For all skin types, daily use', size: '50 ml', price: 2250, imgs: ['c4bb53f8c86339a362c1222d3711c902', 'd7a460fe4047ec81708e968bea393053', '6bb13c0252e2a0eab7e73c21291e6a3c', '396ac3e3790623337586a2372b8ec000'],
+ desc: 'A lightweight mineral sunscreen made for Pakistani summers. Zinc oxide protects against UVA and UVB rays, while green tea and aloe calm skin. No greasy finish.',
+ benefits: ['Broad-spectrum SPF 50 protection', 'Lightweight, non-greasy finish', 'Calms with green tea and aloe'],
+ how: 'As the last step of your morning routine, apply two finger-lengths to face and neck 15 minutes before going out. Reapply every 2 hours outdoors.',
+ ing: 'Aqua, Zinc Oxide, Caprylic/Capric Triglyceride, Aloe Barbadensis Leaf Juice, Glycerin, Camellia Sinensis (Green Tea) Leaf Extract, Cetearyl Olivate, Sorbitan Olivate, Tocopherol (Vitamin E), Xanthan Gum.',
+ caution: 'For external use only. Avoid eyes. Reapply after swimming or sweating. Keep out of reach of children.' },
+P10: { name: 'Multani Mitti & Rose Clay Mask', cat: 'Masks', tag: 'New', skin: 'For oily and combination skin', size: '100 g', price: 1150, imgs: ['03529f386345e56a34e3b3c10304185c', '80d44f9740641000be396526f644c051', '2b1064e4c5bb3ed88bcb8474623badd2'],
+ desc: "A weekly reset for oily skin. Multani mitti, the Fuller's earth our grandmothers trusted, draws out excess oil and dirt, while rose petal powder keeps skin soft and calm.",
+ benefits: ['Draws out excess oil', 'Refines the look of pores', 'Leaves skin soft, not tight'],
+ how: 'Mix one teaspoon with rose water or our Toner Mist into a smooth paste. Apply evenly, avoiding eyes, and rinse after 10 minutes. Use twice a week.',
+ ing: "Solum Fullonum (Multani Mitti / Fuller's Earth), Kaolin, Rosa Damascena (Rose) Petal Powder, Glycyrrhiza Glabra (Licorice) Root Powder, Curcuma Longa (Turmeric) Root Powder.",
+ caution: 'For external use only. Avoid the eye area. Rinse before the mask dries completely if your skin is sensitive. Store in a dry place.' }
+};
+const stages = ['placed', 'confirmed', 'packed', 'shipped', 'out', 'delivered'];
+const cur = Math.max(0, stages.indexOf(this.props.stage === 'ask' || !this.props.stage ? 'shipped' : this.props.stage));
+const S = [['Order placed', '13 Dec, 6:40 am'], ['Order confirmed', '13 Dec, 9:15 am. Payment received.'], ['Packed', '14 Dec, 11:30 am. Packed in Karachi.'], ['Shipped', '14 Dec, 5:10 pm. Handed to the courier.'], ['Out for delivery', 'The rider will call before arriving.'], ['Delivered', 'Expected 16 Dec.']];
+const heads = ['Order received', 'Order confirmed', 'Packed and ready', 'On its way', 'Out for delivery', 'Delivered'];
+const show = this.state.show;
+return {
+ask: !show, show,
+find: () => this.setState({ show: true }), reset: () => this.setState({ show: false }),
+headline: heads[cur], badge: cur === 5 ? 'Delivered' : 'Step ' + (cur + 1) + ' of 6',
+eta: cur === 5 ? 'Delivered on 16 Dec.' : cur === 4 ? 'Arriving today.' : 'Expected delivery: 15–16 Dec.',
+pct: Math.round(cur / 5 * 100) + '%',
+steps: S.map(([title, note], k) => ({ title, note: k <= cur ? note : (k === 5 ? 'Expected 15–16 Dec.' : 'Not yet'), done: k < cur || (k === cur && cur === 5), now: k === cur && cur !== 5, todo: k > cur, line: k === 5 ? 'transparent' : (k < cur ? '#0E3629' : '#D8CDBA'), weight: k <= cur ? '500' : '400', color: k <= cur ? '#0E3629' : '#7A8574' })),
+items: ['P7', 'P1', 'P6'].map((k) => ({ name: D[k].name, img: B(D[k].imgs[0]) }))
+};
+}
+}
+NooreMount(Component, { stage: 'ask' });
+</script>
+</body>
+</html>
