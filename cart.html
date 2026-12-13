@@ -7,10 +7,10 @@
 <meta name="description" content="Review the products in your Nooré bag.">
 <meta property="og:title" content="Your bag | Nooré">
 <meta property="og:description" content="Review the products in your Nooré bag.">
-<meta property="og:image" content="/img/products/p7-main.jpg">
+<meta property="og:image" content="/p7-main.jpg">
 <meta name="theme-color" content="#0E3629">
 <link rel="icon" href="/favicon.ico">
-<link rel="apple-touch-icon" href="/img/icon-512.png">
+<link rel="apple-touch-icon" href="/icon-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -28,7 +28,7 @@ body{margin:0}
 <header style="position:sticky;top:0;z-index:20;background:#F6F1E8;border-bottom:1px solid #E2D6C0">
 <div style="max-width:1280px;margin:0 auto;padding:12px 24px;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:16px">
 <a href="index.html" style="display:inline-flex;align-items:center;gap:8px;min-height:44px;color:#0E3629;text-decoration:none;font-size:15px;flex:1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>Continue shopping</a>
-<a href="index.html" aria-label="Nooré home"><img src="img/logo.svg" alt="Nooré" style="height:44px;display:block"></a>
+<a href="index.html" aria-label="Nooré home"><img src="logo.svg" alt="Nooré" style="height:44px;display:block"></a>
 <div style="flex:1;display:flex;justify-content:flex-end"><span style="display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:#0E3629;color:#F6F1E8;font-size:14px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"></path><path d="M9 8a3 3 0 016 0"></path></svg>Bag ({{ count }})</span></div>
 </div>
 </header>
@@ -120,10 +120,10 @@ body{margin:0}
 </footer>
 </div>
 </template>
-<script src="js/dc.js"></script>
-<script src="js/cart.js"></script>
+<script src="dc.js"></script>
+<script src="cart.js"></script>
 <script>
-const NOORE_IMG = {"b2f47b08f99ad06c11b2bcc229825146": "img/logo.svg", "3d5480865d28e3ae26f486d339a0c1bf": "img/logo-white.svg", "62fedbdb252834a2aca78267590af7e6": "img/products/p1-main.jpg", "553ac4fb8417a8169b3652c40e6352c1": "img/products/p2-main.jpg", "7698566e6a1d6a4a05cfb159426cce90": "img/products/p3-main.jpg", "3fe10549f3787cb5fa1f22e1f65f998a": "img/products/p4-main.jpg", "4fad189e64e291e044e6e96d315df7ea": "img/products/p5-main.jpg", "15d72aed3727421bb539f70a19612a5e": "img/products/p6-main.jpg", "10590b59d2b19eb41254ba57422a5928": "img/products/p7-main.jpg", "ed0628fda010d695e3332551c338eab9": "img/products/p8-main.jpg", "c4bb53f8c86339a362c1222d3711c902": "img/products/p9-main.jpg", "03529f386345e56a34e3b3c10304185c": "img/products/p10-main.jpg", "f4ae1340744e22575295eec9afe149ab": "img/products/p1-f.jpg", "adcbe0b6f7e9d9daa4417b0b5e8df979": "img/products/p1-m.jpg", "587367b0f7d1ab86182a2beb4ae1e9d9": "img/products/p2-f.jpg", "c69b7dcd7db2f52c60a71a564e47b83a": "img/products/p2-m.jpg", "448b8003be3cb258fd12def00098b20c": "img/products/p3-m.jpg", "479ed3a28bad64f313feb61122db8e4e": "img/products/p3-main2.jpg", "02e137861e5ca233b9e376ac803ccc42": "img/products/p4-f.jpg", "9d1f57dda063224dcffe03bc6a884d1e": "img/products/p4-m.jpg", "5d514383d486b32655a207812fb5e6f4": "img/products/p5-f.jpg", "4ca0812e01b854ff8d914c92c231c48a": "img/products/p5-m.jpg", "4d2455fafe0ec798dbc71c403370d129": "img/products/p6-f.jpg", "f3b658f302511de56c09fec6f22ab4c4": "img/products/p7-f.jpg", "032b110352a19839cb2d450aa8e037eb": "img/products/p8-f.jpg", "d7a460fe4047ec81708e968bea393053": "img/products/p9-f.jpg", "6bb13c0252e2a0eab7e73c21291e6a3c": "img/products/p9-m.jpg", "80d44f9740641000be396526f644c051": "img/products/p10-f.jpg", "1dbe339cafa90460ae5b6cc6dac76dee": "img/products/p1-h.jpg", "198bf32ebd9c7bed782497e0e05e9c27": "img/products/p2-h.jpg", "0fdb955588bf79302101d0d59b1ac36d": "img/products/p3-h.jpg", "cdee9ce98a754b4a4e3d8adc8d6c037b": "img/products/p4-h.jpg", "01f602ebc19ed43859df5d51c85983d0": "img/products/p5-h.jpg", "8b0623cf0d665ec02770825499f25f54": "img/products/p6-h.jpg", "3cbafe9f479e211fe1c1fd680e9861a0": "img/products/p7-h.jpg", "472103de0b2e60b1cd7a405f4f8adca3": "img/products/p8-h.jpg", "396ac3e3790623337586a2372b8ec000": "img/products/p9-h.jpg", "2b1064e4c5bb3ed88bcb8474623badd2": "img/products/p10-h.jpg"};
+const NOORE_IMG = {"b2f47b08f99ad06c11b2bcc229825146": "logo.svg", "3d5480865d28e3ae26f486d339a0c1bf": "logo-white.svg", "62fedbdb252834a2aca78267590af7e6": "p1-main.jpg", "553ac4fb8417a8169b3652c40e6352c1": "p2-main.jpg", "7698566e6a1d6a4a05cfb159426cce90": "p3-main.jpg", "3fe10549f3787cb5fa1f22e1f65f998a": "p4-main.jpg", "4fad189e64e291e044e6e96d315df7ea": "p5-main.jpg", "15d72aed3727421bb539f70a19612a5e": "p6-main.jpg", "10590b59d2b19eb41254ba57422a5928": "p7-main.jpg", "ed0628fda010d695e3332551c338eab9": "p8-main.jpg", "c4bb53f8c86339a362c1222d3711c902": "p9-main.jpg", "03529f386345e56a34e3b3c10304185c": "p10-main.jpg", "f4ae1340744e22575295eec9afe149ab": "p1-f.jpg", "adcbe0b6f7e9d9daa4417b0b5e8df979": "p1-m.jpg", "587367b0f7d1ab86182a2beb4ae1e9d9": "p2-f.jpg", "c69b7dcd7db2f52c60a71a564e47b83a": "p2-m.jpg", "448b8003be3cb258fd12def00098b20c": "p3-m.jpg", "479ed3a28bad64f313feb61122db8e4e": "p3-main2.jpg", "02e137861e5ca233b9e376ac803ccc42": "p4-f.jpg", "9d1f57dda063224dcffe03bc6a884d1e": "p4-m.jpg", "5d514383d486b32655a207812fb5e6f4": "p5-f.jpg", "4ca0812e01b854ff8d914c92c231c48a": "p5-m.jpg", "4d2455fafe0ec798dbc71c403370d129": "p6-f.jpg", "f3b658f302511de56c09fec6f22ab4c4": "p7-f.jpg", "032b110352a19839cb2d450aa8e037eb": "p8-f.jpg", "d7a460fe4047ec81708e968bea393053": "p9-f.jpg", "6bb13c0252e2a0eab7e73c21291e6a3c": "p9-m.jpg", "80d44f9740641000be396526f644c051": "p10-f.jpg", "1dbe339cafa90460ae5b6cc6dac76dee": "p1-h.jpg", "198bf32ebd9c7bed782497e0e05e9c27": "p2-h.jpg", "0fdb955588bf79302101d0d59b1ac36d": "p3-h.jpg", "cdee9ce98a754b4a4e3d8adc8d6c037b": "p4-h.jpg", "01f602ebc19ed43859df5d51c85983d0": "p5-h.jpg", "8b0623cf0d665ec02770825499f25f54": "p6-h.jpg", "3cbafe9f479e211fe1c1fd680e9861a0": "p7-h.jpg", "472103de0b2e60b1cd7a405f4f8adca3": "p8-h.jpg", "396ac3e3790623337586a2372b8ec000": "p9-h.jpg", "2b1064e4c5bb3ed88bcb8474623badd2": "p10-h.jpg"};
 class Component extends DCLogic {
 constructor(props) { super(props); this.state = { bag: NooreCart.get() }; }
 saveBag(o) { NooreCart.set(o.bag); this.setState(o); }
